@@ -157,4 +157,12 @@ The local GitHub MCP server was successfully connected to Claude Desktop through
 
 **Environment:** Windows + Docker Desktop + Claude Desktop
 
+## Screenshots
+
+### Docker MCP Server Running
+![GitHub MCP Running](screenshots/docker-mcp-running.png)
+
+### GitHub MCP Configuration
+![GitHub MCP Configuration](screenshots/github-mcp-configuration.png)
+
 **Implementation Date:** 08 December 2026
