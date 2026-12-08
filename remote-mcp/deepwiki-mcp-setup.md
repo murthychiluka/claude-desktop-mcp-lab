@@ -216,4 +216,15 @@ Enabled the DeepWiki connector in the current conversation and repeated the tool
 
 **Environment:** Claude Desktop + DeepWiki Remote MCP
 
+## Screenshots
+
+### DeepWiki Connector Added
+![DeepWiki Connector](screenshots/deepwiki-connector-added.png)
+
+### Remote MCP Tools Loaded
+![DeepWiki Tools](screenshots/deepwiki-tools-loaded.png)
+
+### Successful Tool Execution
+![DeepWiki Execution](screenshots/deepwiki-tool-execution.png)
+
 **Implementation Date:** 08 December 2026
